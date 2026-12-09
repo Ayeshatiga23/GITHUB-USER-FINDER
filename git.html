@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GITHUB USER FINDER</title>
+    <link rel="stylesheet" href="git.css">
+</head>
+<body>
+    <div class="container">
+    <h1> GITHUB USER FINDER </h1>
+     
+    <div class="search-box">
+        <input type="text" id="username-input" placeholder="Enter your github username">
+        ,<button id="search-btn">Search</button>
+    </div>
+    <p id="error-message" class="hidden">User not found!</p>
+
+    <div id="profile-card" class="hidden">
+            <img id="avatar" src="" alt="User Avatar">
+            <h2 id="name"></h2>
+            <p id="bio"></p>
+            <div class="stats">
+                <p>Followers: <span id="followers"></span></p>
+                <p>Following: <span id="following"></span></p>
+                <p>Public Repos: <span id="repos"></span></p>
+            </div>
+            <a id="profile-link" href="" target="_blank">View Profile</a>
+        </div>
+    </div>
+    <script src="git.js"></script>
+    
+</body>
+</html>
